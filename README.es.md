@@ -76,6 +76,8 @@ Revisa tú el contenido sensible. Si un nombre o comentario da indicios de que p
 
 ## Comprueba el plan, la simulación y las pruebas
 
+Si editaste `examples/orbit.json`, guarda tu versión en otro archivo y recupera el original antes de ejecutar pytest. Las pruebas comparan sus planos y duraciones con los de `examples/orbit.md`.
+
 ```sh
 python main.py run --dry-run
 python main.py upload --list

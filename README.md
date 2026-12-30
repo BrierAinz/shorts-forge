@@ -76,6 +76,8 @@ Review sensitive material yourself. The script filter drops audience names when 
 
 ## Check the plan, upload preview and tests
 
+If you edited `examples/orbit.json`, save your version elsewhere and restore the original before running pytest. The tests compare its shots and timings with `examples/orbit.md`.
+
 ```sh
 python main.py run --dry-run
 python main.py upload --list
