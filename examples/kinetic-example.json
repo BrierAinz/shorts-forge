@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "bpm": 120,
+  "beats": 30,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "palette": {
+    "background": "#10141F",
+    "foreground": "#F3EEE3",
+    "accent": "#B8F56B"
+  },
+  "scenes": [
+    {"at": 0, "beats": 4, "text": "UNA IDEA", "style": "punch"},
+    {"at": 4, "beats": 4, "text": "TOMA FORMA", "style": "slide"},
+    {"at": 8, "beats": 4, "text": "COLOR", "style": "punch"},
+    {"at": 12, "beats": 4, "text": "CARÁCTER", "style": "slide"},
+    {"at": 16, "beats": 4, "text": "MOVIMIENTO", "style": "punch"},
+    {"at": 20, "beats": 4, "text": "TU HISTORIA", "style": "slide"},
+    {"at": 24, "beats": 6, "text": "ORBIT\nSTUDIO", "style": "hold"}
+  ]
+}

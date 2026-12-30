@@ -1,0 +1,63 @@
+# Secretos
+.env
+.env.*
+!.env.example
+.secrets/
+credentials*.json
+client_secret*.json
+oauth*.json
+auth*.json
+*token*
+*.pem
+*.key
+
+# Salidas del pipeline (videos, audio, caché de guiones)
+output/
+
+# Assets pesados aportados por el usuario (gameplay, fuentes, intros de voz)
+assets/gameplay/
+assets/fonts/
+assets/intros/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+htmlcov/
+.venv/
+venv/
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Modelos y artefactos pesados
+*.onnx
+*.safetensors
+*.ckpt
+*.pth
+*.bin
+
+# Backups
+*.zip
+*.tar.gz
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+.pytest_tmp/
+
+.pytest_tmp/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+/out/
+*.sqlite*

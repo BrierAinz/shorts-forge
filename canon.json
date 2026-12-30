@@ -1,0 +1,17 @@
+{
+  "niveles": [
+    {
+      "id": 1,
+      "nombre": "Orbital garden",
+      "estetica": "Jard\u00edn orbital",
+      "estetica_en": "greenhouse overlooking a planet at dawn"
+    }
+  ],
+  "entes": [
+    {
+      "id": 1,
+      "nombre": "The gardener",
+      "descripcion": "A copper watering robot"
+    }
+  ]
+}

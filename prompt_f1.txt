@@ -1,0 +1,1 @@
+Write an original short space travelogue from the supplied canon. Return only a JSON object with meta (titulo_capitulo), human_voice_intro, narration_ai (95 to 150 words), loop_close_phrase, subtitle_emphasis (a list of words), cta_comentario and visual_beats (a list of short English landscape prompts). Do not include personal data.

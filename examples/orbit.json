@@ -1,0 +1,5 @@
+[
+  {"text":"Light the engines.", "seconds":3, "scene":"launch"},
+  {"text":"Leave the clouds behind.", "seconds":3, "scene":"climb"},
+  {"text":"Watch a new world rise.", "seconds":3, "scene":"orbit"}
+]

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "bpm": 120,
+  "beats": 12,
+  "width": 360,
+  "height": 640,
+  "fps": 24,
+  "palette": {"background": "#112B39", "foreground": "#FFF3D6", "accent": "#FF795C"},
+  "scenes": [
+    {"at": 0, "beats": 2, "text": "LAST\nTRAIN", "style": "punch"},
+    {"at": 2, "beats": 3, "text": "PLATFORM\n07", "style": "slide"},
+    {"at": 5, "beats": 2, "text": "23:58", "style": "hold"},
+    {"at": 7, "beats": 2, "text": "DOORS\nCLOSING", "style": "slide"},
+    {"at": 9, "beats": 3, "text": "MADE\nIT.", "style": "punch"}
+  ]
+}
